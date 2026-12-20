@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: #111210;
+    background-color: #ffffff;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Condensed Editorial Display Utility */
+.font-editorial {
+  font-family: 'Barlow Condensed', Impact, sans-serif;
+  text-transform: uppercase;
+  line-height: 0.88;
+  letter-spacing: -0.02em;
+}
+
+/* Animated Lime Band Background matching reference swirl */
+.lime-swirl-bg {
+  background:
+    radial-gradient(ellipse 65% 85% at 15% 85%, #519900 0%, transparent 65%),
+    radial-gradient(ellipse 60% 70% at 80% 15%, #b6ec12 0%, transparent 60%),
+    radial-gradient(ellipse 50% 60% at 45% 50%, #98da00 0%, transparent 70%),
+    linear-gradient(135deg, #6bb900 0%, #8ed300 50%, #63aa00 100%);
+}
+
+/* Subtle horizontal scrollbar hide */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Editorial Eyebrow Dot Badge */
+.eyebrow-pill {
+  @apply inline-flex items-center gap-2 border border-paper-line bg-white/90 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-ink backdrop-blur-sm;
+}
+
+.eyebrow-pill-dark {
+  @apply inline-flex items-center gap-2 border border-white/15 bg-white/5 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-white/90 backdrop-blur-sm;
+}
+
+/* Sharp subtle grid line */
+.hairline-grid {
+  background-image: linear-gradient(to right, rgba(17, 18, 16, 0.05) 1px, transparent 1px);
+  background-size: 25% 100%;
+}
+
+/* Smooth image hover zoom */
+.editorial-img-wrap img {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.editorial-img-wrap:hover img {
+  transform: scale(1.04);
+}
