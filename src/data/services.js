@@ -21,7 +21,8 @@ export const SERVICE_CATEGORIES = [
     shortTitle: 'SEO / AEO / GEO',
     description:
       'Dominate Google Search, local Maps, answer engines, and generative AI recommendations where modern buyers discover brands.',
-    image: '/images/case-study-mosaic.jpg',
+    image: '/images/pillar-search-ai.jpg',
+    fullBleedImage: true,
     slugs: [
       'seo',
       'aeo',
@@ -36,7 +37,8 @@ export const SERVICE_CATEGORIES = [
     shortTitle: 'Ads & Leads',
     description:
       'Full-funnel Google Ads, Meta Ads, and predictable lead generation systems engineered for lower CAC and measurable pipeline.',
-    image: '/images/case-study-growth.jpg',
+    image: '/images/pillar-paid-ads.jpg',
+    fullBleedImage: true,
     slugs: [
       'google-ads',
       'meta-ads',
@@ -51,7 +53,8 @@ export const SERVICE_CATEGORIES = [
     shortTitle: 'Brand & Data',
     description:
       'Distinctive brand building, scroll-stopping social media, analytics clarity, and founder-level growth consulting.',
-    image: '/images/process-cloud.jpg',
+    image: '/images/pillar-brand-social.jpg',
+    fullBleedImage: true,
     slugs: [
       'social-media-management',
       'marketing-analytics',
