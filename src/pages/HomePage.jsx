@@ -208,35 +208,52 @@ export default function HomePage({ onOpenBooking }) {
             {/* Active Large Acid-Lime Framed Card */}
             <div className="lg:col-span-5">
               <AnimatePresence mode="wait">
-                <motion.div
-                  key={SERVICE_CATEGORIES[activePillarIdx].id}
-                  initial={{ opacity: 0, y: 12 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -12 }}
-                  transition={{ duration: 0.25 }}
-                  className="flex h-full flex-col justify-between rounded-card border-[4px] border-lime-plug bg-lime-plug p-4 shadow-lime"
-                >
-                  <div className="editorial-img-wrap aspect-[4/3] w-full overflow-hidden rounded-xl bg-white">
+                {SERVICE_CATEGORIES[activePillarIdx].fullBleedImage ? (
+                  <motion.div
+                    key={SERVICE_CATEGORIES[activePillarIdx].id}
+                    initial={{ opacity: 0, y: 12 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: -12 }}
+                    transition={{ duration: 0.25 }}
+                    className="editorial-img-wrap h-full w-full overflow-hidden rounded-card bg-ink shadow-lime"
+                  >
                     <img
                       src={SERVICE_CATEGORIES[activePillarIdx].image}
                       alt={SERVICE_CATEGORIES[activePillarIdx].title}
-                      className="h-full w-full object-cover grayscale contrast-125"
+                      className="h-full w-full object-cover"
                     />
-                  </div>
-                  <div className="mt-5 flex items-end justify-between gap-4 px-1 pb-1">
-                    <div>
-                      <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-ink/70">
-                        Pillar {SERVICE_CATEGORIES[activePillarIdx].code} / 04
-                      </p>
-                      <h3 className="mt-1 font-editorial text-4xl leading-none text-ink">
-                        {SERVICE_CATEGORIES[activePillarIdx].title}
-                      </h3>
-                      <p className="mt-2 max-w-sm text-xs leading-relaxed text-ink/80">
-                        {SERVICE_CATEGORIES[activePillarIdx].description}
-                      </p>
+                  </motion.div>
+                ) : (
+                  <motion.div
+                    key={SERVICE_CATEGORIES[activePillarIdx].id}
+                    initial={{ opacity: 0, y: 12 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: -12 }}
+                    transition={{ duration: 0.25 }}
+                    className="flex h-full flex-col justify-between rounded-card border-[4px] border-lime-plug bg-lime-plug p-4 shadow-lime"
+                  >
+                    <div className="editorial-img-wrap aspect-[4/3] w-full overflow-hidden rounded-xl bg-white">
+                      <img
+                        src={SERVICE_CATEGORIES[activePillarIdx].image}
+                        alt={SERVICE_CATEGORIES[activePillarIdx].title}
+                        className="h-full w-full object-cover grayscale contrast-125"
+                      />
                     </div>
-                  </div>
-                </motion.div>
+                    <div className="mt-5 flex items-end justify-between gap-4 px-1 pb-1">
+                      <div>
+                        <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-ink/70">
+                          Pillar {SERVICE_CATEGORIES[activePillarIdx].code} / 04
+                        </p>
+                        <h3 className="mt-1 font-editorial text-4xl leading-none text-ink">
+                          {SERVICE_CATEGORIES[activePillarIdx].title}
+                        </h3>
+                        <p className="mt-2 max-w-sm text-xs leading-relaxed text-ink/80">
+                          {SERVICE_CATEGORIES[activePillarIdx].description}
+                        </p>
+                      </div>
+                    </div>
+                  </motion.div>
+                )}
               </AnimatePresence>
             </div>
 

@@ -6,7 +6,8 @@ export const SERVICE_CATEGORIES = [
     shortTitle: 'Web & AI',
     description:
       'High-converting web platforms, intelligent AI automations, and scalable creative engines built for speed and ROI.',
-    image: '/images/service-strategy-bw.jpg',
+    image: '/images/pillar-web-ai.jpg',
+    fullBleedImage: true,
     slugs: [
       'website-development',
       'ai-solutions-automation',
