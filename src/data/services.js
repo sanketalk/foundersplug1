@@ -172,7 +172,7 @@ export const SERVICES = [
     faqs: [
       { q: 'Will the content look obviously AI-generated?', a: 'Never. Human art direction, careful retouching, and brand typography ensure every visual looks crisp and authentic.' },
     ],
-    image: '/images/case-study-mosaic.jpg',
+    image: '/images/service-ai-content.jpg',
     accent: 'lime',
   },
   {
@@ -208,7 +208,7 @@ export const SERVICES = [
     faqs: [
       { q: 'Which platforms do you manage?', a: 'We specialize in Instagram, LinkedIn, Facebook, and YouTube Shorts tailored to your buyer demographic.' },
     ],
-    image: '/images/process-cloud.jpg',
+    image: '/images/service-social-media.jpg',
     accent: 'lime',
   },
   {
@@ -244,7 +244,7 @@ export const SERVICES = [
     faqs: [
       { q: 'How fast can we see improvements on Google Maps?', a: 'Profile impressions typically climb within 2–4 weeks, with stronger call volume compounding over 60–90 days.' },
     ],
-    image: '/images/service-strategy-bw.jpg',
+    image: '/images/service-google-profile.jpg',
     accent: 'dark',
   },
   {
